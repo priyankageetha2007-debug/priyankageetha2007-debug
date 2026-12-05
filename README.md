@@ -1,198 +1,208 @@
-## Hi there 👋
-<!--
-╔══════════════════════════════════════════════════════════════╗
-║                  GITHUB PROFILE README                      ║
-║             Replace all placeholders with your details       ║
-╚══════════════════════════════════════════════════════════════╝
--->
 
-<!-- 🌸 RESPONSIVE PINK BANNER 🌸 -->
+<!-- ===================================================== -->
+<!--                 PRIYANKA K - PROFILE README            -->
+<!-- ===================================================== -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:F8BBD0,100:EF93C4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-  <img width="100%" alt="Pink GitHub banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:F8BBD0,100:EF93C4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-</picture>
+<div align="center">
 
-<br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=12,20,24&text=Priyanka%20K&fontColor=ffffff&fontSize=55&fontAlignY=38&desc=Software%20Developer%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=17&animation=fadeIn"/>
+    <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=12,20,24&text=Priyanka%20K&fontColor=ffffff&fontSize=55&fontAlignY=38&desc=Software%20Developer%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=17&animation=fadeIn" width="100%"/>
+  </picture>
 
-<!-- 👋 INTRODUCTION -->
+  <h1>Hey there, I'm Priyanka K 👋</h1>
 
-<h1 align="center">
-  Hey there, I'm [YOUR_NAME] 👋
-</h1>
+  <h3>💗 Aspiring Software Developer | Full Stack Developer | Web Developer</h3>
 
-<h3 align="center">
-  [YOUR_ROLE] | [YOUR_SPECIALIZATION] | Lifelong Learner
-</h3>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Passionate+about+Software+Development;Full+Stack+Web+Developer;Java+%7C+Python+%7C+Spring+Boot;Building+Creative+and+Useful+Projects;Always+Learning+Something+New!" alt="Typing SVG"/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Passionate+Developer+%F0%9F%92%BB;Building+Creative+Projects+%F0%9F%8C%B8;Always+Learning+Something+New+%E2%9C%A8" alt="Typing SVG"/>
-</p>
+  <br/>
 
-<p align="center">
-  <a href="https://github.com/[YOUR_USERNAME]">
-    <img src="https://img.shields.io/github/followers/[YOUR_USERNAME]?label=Followers&style=for-the-badge&color=EF93C4&labelColor=1a1a1a" alt="GitHub Followers"/>
+  <img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development- EF93C4?style=for-the-badge&logo=code&logoColor=white" alt="Focus"/>
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-F8BBD0?style=for-the-badge&logo=github&logoColor=white" alt="Status"/>
+
+  <br/><br/>
+
+  <a href="https://github.com/priyankageetha2007-debug">
+    <img src="https://img.shields.io/github/followers/priyankageetha2007-debug?label=Followers&style=for-the-badge&color=EF93C4&logo=github" />
   </a>
-  <a href="https://github.com/[YOUR_USERNAME]?tab=repositories">
-    <img src="https://img.shields.io/github/stars/[YOUR_USERNAME]?affiliations=OWNER&style=for-the-badge&color=F8BBD0&labelColor=1a1a1a" alt="GitHub Stars"/>
+  <a href="https://github.com/priyankageetha2007-debug?tab=repositories">
+    <img src="https://img.shields.io/github/stars/priyankageetha2007-debug?label=Stars&style=for-the-badge&color=F8BBD0&logo=github" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=[YOUR_USERNAME]&style=for-the-badge&color=FF69B4&label=PROFILE+VIEWS" alt="Profile Views"/>
-</p>
+  <img src="https://komarev.com/ghpvc/?username=priyankageetha2007-debug&label=Profile%20Views&color=FF69B4&style=for-the-badge" />
 
-<br/>
+</div>
 
 ---
 
-<!-- 🌷 ABOUT ME -->
+## 🌸 About Me
 
-<h2 align="center">🌷 About Me</h2>
-
-<table align="center" border="0">
+<table>
 <tr>
-<td width="65%" valign="middle">
+<td width="65%" valign="top">
 
-### 💗 A Little About Me
+### Hello! I'm Priyanka 💕
 
-- 🌸 Hi! I'm **[YOUR_NAME]**.
-- 🎓 Currently studying **[YOUR_DEGREE]** at **[YOUR_COLLEGE]**.
-- 💻 Passionate about **[YOUR_TECHNICAL_INTERESTS]**.
-- 🌱 Currently learning **[CURRENTLY_LEARNING]**.
-- 🚀 Working on exciting projects in **[YOUR_DOMAIN]**.
-- 🎯 Goal: Become a skilled **[YOUR_CAREER_GOAL]**.
-- 💡 I love exploring new technologies and solving problems.
-- 🤝 Open to collaborations, internships and opportunities.
-- 📍 Based in **[YOUR_LOCATION]**.
+- 🎓 Pursuing B.Sc. Computer Science at St. John's College.
+- 💻 Passionate about Software and Full Stack Development.
+- 🌱 Currently improving my skills in Java, Spring Boot and SQL.
+- 🚀 Experienced in building database-driven web applications.
+- 🤖 Interested in AI-powered applications and innovative technologies.
+- 💡 Love solving problems and learning new technologies.
+- 🎯 Career Goal: To become a skilled Software Developer in a reputed IT company.
+- ✨ Believe in continuous learning and consistent improvement.
 
-### ✨ My Philosophy
+**My Developer Philosophy:**
 
-> "Code with passion, create with purpose, and never stop learning."
+"Turning ideas into reality through code, creativity and continuous learning."
 
 </td>
 
 <td width="35%" align="center" valign="middle">
 
-<img src="[YOUR_PROFILE_IMAGE_URL]" width="100%" alt="Profile illustration"/>
+<img src="https://github.com/priyankageetha2007-debug.png" width="190" style="border-radius:50%;" alt="Priyanka's GitHub Profile Picture"/>
 
 <br/><br/>
 
-**[YOUR_NAME]**
+**Priyanka K**
 
-<sub>Developer | Creator | Learner</sub>
+*Software Developer*
+
+📍 Tirunelveli, Tamil Nadu, India
 
 </td>
 </tr>
 </table>
 
-<br/>
+---
+
+## 💻 Tech Stack & Tools
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=java,python,cpp,php" />
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" />
+
+### Backend Development
+
+<img src="https://skillicons.dev/icons?i=spring,php" />
+
+### Database & Analytics
+
+<img src="https://skillicons.dev/icons?i=mysql" />
+
+<img src="https://img.shields.io/badge/Oracle%20APEX-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/R%20Programming-276DC3?style=for-the-badge&logo=r&logoColor=white"/>
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,eclipse,vscode" />
+
+</div>
 
 ---
 
-<!-- 🛠️ TECH STACK -->
+## 🚀 Featured Projects
 
-<h2 align="center">🛠️ Tech Stack & Tools</h2>
+<div align="center">
 
-<p align="center">
-  <i>Technologies I use and continuously explore</i>
-</p>
+### 🛒 Smartmart Hub
+**Full-Stack E-Commerce Web Application**
 
-<h3 align="center">💻 Programming Languages</h3>
+A complete e-commerce and store management platform featuring:
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,ts&theme=light" alt="Programming Languages"/>
-</p>
+- Shopping cart and inventory management.
+- Customer, Store Employee and Admin roles.
+- Automated digital invoice generation.
+- Product aisle, section and shelf lookup.
 
-<h3 align="center">🎨 Frontend Development</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react&theme=light" alt="Frontend Technologies"/>
-</p>
-
-<h3 align="center">⚙️ Backend Development</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=spring,nodejs,php&theme=light" alt="Backend Technologies"/>
-</p>
-
-<h3 align="center">🗄️ Database & Cloud</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase&theme=light" alt="Database Technologies"/>
-</p>
-
-<h3 align="center">🔧 Tools & Platforms</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,idea,postman&theme=light" alt="Developer Tools"/>
-</p>
-
-<br/>
+**Tech Stack:** Python • MySQL • Bootstrap 5
 
 ---
 
-<!-- 📊 GITHUB STATISTICS -->
+### 🌍 Tourist Guide & Local Language Translator
 
-<h2 align="center">📊 GitHub Statistics</h2>
+A tourism platform designed to help travellers explore destinations and overcome language barriers.
 
-<p align="center">
-  <i>A little overview of my GitHub journey 💗</i>
-</p>
+- 100+ tourist destinations across 6 categories.
+- Multi-language translation support.
+- Text, voice and camera OCR translation.
+- AI-assisted travel features.
+- Itinerary planning and admin dashboard.
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=[YOUR_USERNAME]&show_icons=true&hide_border=true&title_color=FF69B4&icon_color=EF93C4&text_color=F8BBD0&bg_color=0D1117&rank_icon=github" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_USERNAME]&layout=compact&hide_border=true&title_color=FF69B4&text_color=F8BBD0&bg_color=0D1117" alt="Top Languages"/>
-</p>
-
-<br/>
-
-<h2 align="center">🔥 GitHub Streak</h2>
-
-<p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=[YOUR_USERNAME]&theme=dark&hide_border=true&background=0D1117&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=F8BBD0&currStreakNum=FF69B4&sideNums=EF93C4&dates=FFFFFF" alt="GitHub Streak"/>
-</p>
-
-<br/>
-
-<h2 align="center">📈 Contribution Activity</h2>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_USERNAME]&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true" alt="GitHub Activity Graph"/>
-</p>
-
-<br/>
+**Tech Stack:** PHP 8 • MySQL • JavaScript
 
 ---
 
-<!-- 🐍 CONTRIBUTION SNAKE -->
+### 🌱 Natural Guardian Agent
+**AI Crop Disease Assistant**
 
-<h2 align="center">🐍 My Contribution Journey</h2>
+An AI-powered assistant designed to help identify plant diseases and provide natural treatment suggestions.
 
-<p align="center">
-  <i>Every contribution is a step forward! 🌸</i>
-</p>
+- Symptom-based plant disease diagnosis.
+- Structured treatment recommendations.
+- Preventive care guidance.
+- Modular Python agent architecture.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/[YOUR_USERNAME]/[YOUR_USERNAME]/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation"/>
-</p>
+**Tech Stack:** Python • AI • Tool-Calling Workflows
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=priyankageetha2007-debug&show_icons=true&hide_border=true&title_color=FF69B4&icon_color=EF93C4&text_color=F8BBD0&bg_color=0D1117&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyankageetha2007-debug&layout=compact&hide_border=true&title_color=FF69B4&text_color=F8BBD0&bg_color=0D1117" />
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=priyankageetha2007-debug&theme=transparent&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0&stroke=FF69B4&background=0D1117" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=priyankageetha2007-debug&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true&custom_title=Priyanka's%20Contribution%20Graph" width="100%"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/priyankageetha2007-debug/priyankageetha2007-debug/output/github-contribution-grid-snake-pink.svg" alt="Contribution Snake Animation" width="100%"/>
+
+</div>
 
 <!--
-IMPORTANT:
-Set up the GitHub Action below in your profile repository.
+GITHUB ACTION SETUP:
 
 Create:
 .github/workflows/snake.yml
 
 Add the following workflow:
--->
 
-<!-- GITHUB ACTION: CONTRIBUTION SNAKE -->
-
-<!--
 name: Generate Contribution Snake
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 */12 * * *"
   workflow_dispatch:
 
 permissions:
@@ -205,194 +215,105 @@ jobs:
       - name: Generate Snake
         uses: Platane/snk@v3
         with:
-          github_user_name: ${{ github.repository_owner }}
+          github_user_name: priyankageetha2007-debug
           outputs: |
             dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake-pink.svg?palette=github-dark&color_snake=%23FF69B4&color_dots=%230D1117,%23F8BBD0,%23EF93C4,%23FF69B4,%23E75480
 
       - name: Deploy Snake
-        uses: peaceiris/actions-gh-pages@v4
+        uses: crazy-max/ghaction-github-pages@v4
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist
-          publish_branch: output
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+After adding this workflow:
+1. Open your repository's Actions tab.
+2. Enable GitHub Actions if required.
+3. Run Generate Contribution Snake.
+4. Check the output branch.
 -->
 
-<br/>
+---
+
+## 🏆 Certifications
+
+<div align="center">
+
+| Certification | Organization |
+|:---|:---|
+| Fundamentals of Object Oriented Programming | NPTEL |
+| 5-Day AI Agents: Intensive Vibe Coding Course | Google & Kaggle |
+| TCS iON Career Edge – Young Professional | TCS iON |
+| Java Certification | HackerRank |
+| Google AI Essentials | Google & Coursera |
+
+</div>
 
 ---
 
-<!-- 🚀 FEATURED PROJECTS -->
+## 🤝 Let's Connect!
 
-<h2 align="center">🚀 Featured Projects</h2>
+<div align="center">
 
-<p align="center">
-  <i>Some things I've built with passion and creativity</i>
-</p>
-
-<table align="center">
-<tr>
-<td width="50%" align="center">
-
-### 🌸 [PROJECT_NAME_1]
-
-[PROJECT_DESCRIPTION_1]
-
-**Tech:** [TECH_STACK_1]
-
-<a href="https://github.com/[YOUR_USERNAME]/[REPOSITORY_1]">
-  <img src="https://img.shields.io/badge/View_Project-FF69B4?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%" align="center">
-
-### 💻 [PROJECT_NAME_2]
-
-[PROJECT_DESCRIPTION_2]
-
-**Tech:** [TECH_STACK_2]
-
-<a href="https://github.com/[YOUR_USERNAME]/[REPOSITORY_2]">
-  <img src="https://img.shields.io/badge/View_Project-EF93C4?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" align="center">
-
-### ✨ [PROJECT_NAME_3]
-
-[PROJECT_DESCRIPTION_3]
-
-**Tech:** [TECH_STACK_3]
-
-<a href="https://github.com/[YOUR_USERNAME]/[REPOSITORY_3]">
-  <img src="https://img.shields.io/badge/View_Project-F8BBD0?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-</td>
-
-<td width="50%" align="center">
-
-### 🚀 [PROJECT_NAME_4]
-
-[PROJECT_DESCRIPTION_4]
-
-**Tech:** [TECH_STACK_4]
-
-<a href="https://github.com/[YOUR_USERNAME]/[REPOSITORY_4]">
-  <img src="https://img.shields.io/badge/View_Project-FF69B4?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-</table>
+I'm always excited to connect with developers, collaborate on projects and explore new opportunities! 💗
 
 <br/>
+
+<a href="https://www.linkedin.com/in/priyanka-k-67559b324/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://x.com/YOUR_X_USERNAME">
+  <img src="https://img.shields.io/badge/X-Follow-black?style=for-the-badge&logo=x&logoColor=white"/>
+</a>
+
+<a href="https://instagram.com/YOUR_INSTAGRAM_USERNAME">
+  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="https://www.tiktok.com/@YOUR_TIKTOK_USERNAME">
+  <img src="https://img.shields.io/badge/TikTok-Follow-000000?style=for-the-badge&logo=tiktok&logoColor=white"/>
+</a>
+
+<a href="https://www.youtube.com/@YOUR_YOUTUBE_USERNAME">
+  <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+</a>
+
+<a href="mailto:priyankageetha2007@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EF93C4?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### 💌 Feel free to reach out!
+
+**Let's build something amazing together!**
+
+</div>
 
 ---
 
-<!-- 🏆 ACHIEVEMENTS -->
+## 💗 A Little Motivation
 
-<h2 align="center">🏆 GitHub Achievements</h2>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=[YOUR_USERNAME]&theme=dracula&no-frame=true&no-bg=true&margin-w=10&column=6" alt="GitHub Trophies"/>
+### "Code. Learn. Build. Repeat."
+
+*Every expert was once a beginner. Keep learning, keep growing!* 🌷
+
+</div>
+
+<!-- FOOTER -->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer&animation=fadeIn" width="100%"/>
+
+**Thanks for visiting my GitHub profile! 💖**
+
+⭐ From [Priyanka K](https://github.com/priyankageetha2007-debug)
+
+</div>
 </p>
-
-<br/>
-
----
-
-<!-- 🤝 CONNECT WITH ME -->
-
-<h2 align="center">🤝 Let's Connect!</h2>
-
-<p align="center">
-  <i>I'm always excited to connect, collaborate and share ideas!</i>
-</p>
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/[YOUR_LINKEDIN_USERNAME]/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<a href="https://x.com/[YOUR_X_USERNAME]">
-  <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-</a>
-
-<a href="https://www.instagram.com/[YOUR_INSTAGRAM_USERNAME]/">
-  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-
-<a href="https://www.tiktok.com/@[YOUR_TIKTOK_USERNAME]">
-  <img src="https://img.shields.io/badge/TikTok-Follow-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-</a>
-
-<a href="https://www.youtube.com/@[YOUR_YOUTUBE_USERNAME]">
-  <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-</a>
-
-<a href="mailto:[YOUR_EMAIL]">
-  <img src="https://img.shields.io/badge/Email-Contact-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
-</p>
-
-<br/>
-
----
-
-<!-- 💗 SUPPORT -->
-
-<h2 align="center">💗 Support My Work</h2>
-
-<p align="center">
-  If you like my projects, consider giving them a ⭐.
-  Your support motivates me to build more!
-</p>
-
-<p align="center">
-  <a href="https://github.com/[YOUR_USERNAME]?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_My_Repositories-FF69B4?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-<br/>
-
-<!-- 🌸 FOOTER -->
-
-<p align="center">
-  <b>✨ Thanks for visiting my profile! ✨</b>
-</p>
-
-<p align="center">
-  <i>Keep learning. Keep building. Keep growing. 🌷</i>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:F8BBD0&height=120&section=footer&animation=fadeIn" width="100%" alt="Pink waving footer"/>
-</p>
-
-<p align="center">
-  <sub>Made with 💗 by [YOUR_NAME] | © [YEAR]</sub>
-</p>
-<!--
-**priyankageetha2007-debug/priyankageetha2007-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
